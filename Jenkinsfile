@@ -8,7 +8,7 @@ pipeline {
     stage('Setup') {
       steps { 
         echo 'Checkout and prepare the version'
-        echo '>>test1 branch<<'
+        echo '>>main branch<<'
       }
     }
     stage('Build & Test Code') {
