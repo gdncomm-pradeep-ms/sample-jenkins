@@ -7,6 +7,7 @@ pipeline {
   stages {
     stage('Setup') {
       steps { echo 'Checkout and prepare the version' }
+      steps { echo '>>test1 branch<<' }
     }
     stage('Build & Test Code') {
       when { expression { params.RELEASE_TYPE == 'Build branch' } }
